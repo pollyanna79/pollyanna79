@@ -33,7 +33,7 @@ Profissional analítica, criativa e orientada a resultados, com forte foco em re
 
 Uma aplicação moderna e de alta performance que integra uma interface rica em componentes React com um ecossistema avançado de Engenharia de Dados. O diferencial arquitetural deste projeto foi descentralizar o processamento, aplicando regras de negócio e inteligência computacional diretamente no motor do banco de dados para garantir sincronização em tempo real e integridade absoluta.
 
-Stack Tecnológica: React.js, Tailwind CSS, MySQL (Cloud / Hospedagem Remota), MySQL Workbench, Hooks Avançados.
+Stack Tecnológica: React.js, Tailwind CSS, MySQL (Render / Hospedagem Remota), MySQL Workbench, Hooks Avançados.
 
 Arquitetura & Engenharia de Dados:
 
