@@ -33,7 +33,7 @@ Profissional analítica, criativa e orientada a resultados, com forte foco em re
 
 Uma aplicação moderna e de alta performance que integra uma interface rica em componentes React com um ecossistema avançado de Engenharia de Dados. O diferencial arquitetural deste projeto foi descentralizar o processamento, aplicando regras de negócio e inteligência computacional diretamente no motor do banco de dados para garantir sincronização em tempo real e integridade absoluta.
 
-Stack Tecnológica: React.js, Tailwind CSS, MySQL (Render / Hospedagem Remota), MySQL Workbench, Hooks Avançados.
+Stack Tecnológica: React.js, Tailwind CSS, SQL (Render / Hospedagem Remota), SQL Banco Supabase, Hooks Avançados.
 
 Arquitetura & Engenharia de Dados:
 
@@ -44,8 +44,8 @@ Triggers & Stored Procedures: Automação de regras de integridade e encapsulame
 Ponte de Conexão Segura: Configuração de rede remota com tunelamento e protocolos de segurança para comunicação rápida e blindada entre a aplicação React e o banco em nuvem.
 
 Destaques de Negócio: Sincronização reativa de inventário (bloqueio visual imediato de itens esgotados), fluxo de compra seguro com validação transacional e tratamento robusto de concorrência.
-* **Repositório no GitHub : https://github.com/pollyanna79/backendsupermarket.git
-🔗 Links do Projeto:https://backendsupermarket-git-master-pollyannasanto.vercel.app
+* **Repositório no GitHub : https://github.com/pollyanna79/loja-amigo-do-bairro
+🔗 Links do Projeto: https://loja-amigo-do-bairro.vercel.app/
 *
 ##2. 🍿 Cinemark – Plataforma Web Full-Stack Interativa
 Plataforma web de alta interatividade focada em componentização avançada e experiência do usuário (UX), simulando a gestão de reservas, sessões e exibições de forma fluida.
